@@ -217,3 +217,43 @@ body{min-width:0}
 .fireeye-alert b{font-size:9px;color:#ddd4c1;overflow-wrap:anywhere}
 @media(max-width:700px){.fireeye-panel{padding:12px}.fireeye-metrics{grid-template-columns:1fr}.fireeye-map-demo{height:180px}.fireeye-title img{width:52px;height:52px}.fireeye-panel-head{gap:7px}.fireeye-panel-head>span{white-space:normal;text-align:center}}
 @media(max-width:360px){.fireeye-title img{width:44px;height:44px}.fireeye-title h3{font-size:34px}.fireeye-panel-head b{font-size:9px}.fireeye-panel-head>img{flex-basis:38px;width:38px;height:38px}}
+
+/* HAVOC GUARD ground monitoring and IKARIUS airspace module */
+.product-title{display:flex;align-items:center;gap:14px;margin:18px 0}
+.product-title img{width:62px;height:62px;flex:0 0 62px;padding:3px;border:1px solid #36515a;border-radius:14px;background:#10191d;box-shadow:0 8px 28px #0006}
+.product-title h3{margin:0;font-size:clamp(38px,4.6vw,60px);letter-spacing:.025em}
+.havoc-title h3 span{color:#36d9ca}
+.havoc .meta{color:#72c6bc}
+.havoc .consolebar b{display:flex;align-items:center;gap:8px}
+.havoc .consolebar b img{flex:0 0 24px}
+.project-goal{padding:13px 15px;margin:19px 0;border-left:3px solid #36d9ca;background:#10201f;color:#d5e4e3!important;font-size:13px!important;line-height:1.7}
+.project-goal b{display:block;margin-bottom:4px;color:#62d8cc;letter-spacing:.04em}
+.havoc .project-goal{border-color:#36d9ca;background:#10201f}
+.ikar{border-color:#397e90;background:linear-gradient(145deg,#10232a,#0a141a 78%)}
+.ikar .meta{color:#66c4d9}
+.ikar-title h3 span{font-size:.47em;color:#68c8dc;white-space:nowrap}
+.ikar .project-goal{border-color:#68c8dc;background:#102027}
+.ikar .project-goal b{color:#68c8dc}
+.scope-note{padding:12px 14px;margin:16px 0;border-left:3px solid #78a5ad;background:#101c21;color:#bccbd0!important;font-size:12px!important;line-height:1.65}
+.ikar-panel{width:100%;padding:16px;background:radial-gradient(ellipse at 50% 0%,#183640,#0c171c 66%);border:1px solid #35616b;border-radius:16px;box-shadow:0 20px 55px #0008;overflow:hidden}
+.ikar-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:12px;border-bottom:1px solid #29444c}
+.ikar-head b{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.6px;color:#d5e8e9;overflow-wrap:anywhere}
+.ikar-head img{flex:0 0 30px;border:1px solid #3f646a;border-radius:8px}
+.ikar-head b span{color:#63cbd8}
+.ikar-head>span{flex:0 0 auto;font-size:8px;letter-spacing:.5px;color:#79d4df}
+.ikar-grid{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(77px,1fr));gap:7px;padding:18px;margin:14px 0;min-height:270px;overflow:hidden;border:1px solid #2c4f56;border-radius:12px;background-color:#0b1b20;background-image:linear-gradient(#163139 1px,transparent 1px),linear-gradient(90deg,#163139 1px,transparent 1px),radial-gradient(ellipse,#173c43 0%,#10272e 37%,#0b1b20 74%);background-size:26px 26px,26px 26px,100% 100%}
+.ikar-sector{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:9px;border:1px solid #315b64;border-radius:8px;background:#10242be8;transition:border-color .2s,background .2s,box-shadow .2s}
+.ikar-sector small{font-size:8px;letter-spacing:1px;color:#79c5d2}
+.ikar-sector b{font-size:9px;letter-spacing:.4px;color:#c4dadd;overflow-wrap:anywhere}
+.ikar-sector.active{border-color:#ffb74d;background:#48351b;box-shadow:0 0 22px #ffb74d55}
+.ikar-site{position:absolute;z-index:2;left:50%;top:50%;display:flex;flex-direction:column;align-items:center;gap:2px;transform:translate(-50%,-50%);padding:8px 12px;border:1px solid #5ba7ad;border-radius:9px;background:#0b1a1eef;color:#cce9e8;box-shadow:0 0 0 13px #43b6c417}
+.ikar-site span{font-size:21px;line-height:1}
+.ikar-site b{max-width:115px;font-size:7px;letter-spacing:.5px;text-align:center}
+.ikar-object{position:absolute;z-index:4;display:none;right:24%;top:22%;width:26px;height:26px;place-items:center;border:1px solid #ffc16d;border-radius:50%;background:#33291a;color:#ffd391;box-shadow:0 0 0 6px #ffb74d2a,0 0 22px #ffb74d88}
+.ikar-panel:has(.ikar-sector.active) .ikar-object{display:grid}
+.ikar-readout{display:flex;justify-content:space-between;gap:8px;padding:10px 11px;border:1px solid #294951;border-radius:8px;background:#0d1e23;color:#a5d4d9}
+.ikar-readout span,.ikar-readout b{font-size:8px;letter-spacing:.45px;overflow-wrap:anywhere}
+.ikar-readout b{color:#d0e0e2;text-align:right}
+.ikar-panel .alertline{margin-top:9px}
+@media(max-width:700px){.product-title{gap:10px}.product-title img{width:52px;height:52px;flex-basis:52px}.product-title h3{font-size:clamp(34px,8vw,48px)}.ikar-panel{padding:12px}.ikar-grid{gap:5px;padding:11px;min-height:240px;grid-template-rows:repeat(3,minmax(68px,1fr))}.ikar-sector{padding:6px}.ikar-sector b{font-size:8px}.ikar-head{align-items:flex-start}.ikar-head>span{max-width:82px;text-align:right;white-space:normal}.ikar-readout{flex-direction:column}.ikar-readout b{text-align:left}}
+@media(max-width:360px){.product-title img{width:44px;height:44px;flex-basis:44px}.product-title h3{font-size:31px}.ikar-title h3 span{font-size:.42em}.ikar-head b{font-size:9px}.ikar-head img{width:26px;height:26px;flex-basis:26px}.ikar-grid{padding:7px;gap:4px}.ikar-sector small{font-size:7px}.ikar-sector b{font-size:7px}}
