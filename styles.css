@@ -289,3 +289,12 @@ body{min-width:0}
 .partner-actions .btn{min-height:46px}
 @media(max-width:900px){.partner-way-grid{grid-template-columns:1fr}}
 @media(max-width:700px){.partner-grid{grid-template-columns:minmax(0,1fr)}.partner-card{padding:21px}.partner-ways{padding:20px 14px;margin-top:36px}.partner-card h3{font-size:21px}.partner-card>p,.partner-way-grid p{font-size:15px}}
+
+/* Software solutions section */
+.software{max-width:none;background:#0a1421;padding-top:82px;padding-bottom:82px}
+.software>.sectionhead,.software-card{max-width:1260px;margin-left:auto;margin-right:auto}
+.software-card{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:25px 30px;border:1px solid #344b63;background:linear-gradient(145deg,#132335,#0b1421);border-radius:16px}
+.software-card-label{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:1.8px}
+.software-card h3{font-size:clamp(23px,3vw,32px);margin:10px 0 0}
+.software-card>p{color:#c2d0de;font-size:15px;line-height:1.6;margin:0;text-align:right}
+@media(max-width:700px){.software-card{align-items:flex-start;flex-direction:column;padding:22px}.software-card>p{text-align:left}}
