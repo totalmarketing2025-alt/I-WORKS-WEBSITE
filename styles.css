@@ -298,3 +298,23 @@ body{min-width:0}
 .software-card h3{font-size:clamp(23px,3vw,32px);margin:10px 0 0}
 .software-card>p{color:#c2d0de;font-size:15px;line-height:1.6;margin:0;text-align:right}
 @media(max-width:700px){.software-card{align-items:flex-start;flex-direction:column;padding:22px}.software-card>p{text-align:left}}
+
+/* Check My ID product card */
+.software-card.checkmyid-card{margin-top:20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:clamp(22px,4vw,48px);padding:clamp(22px,3.5vw,42px);background:radial-gradient(ellipse at 9% 0%,#272041 0%,transparent 56%),linear-gradient(145deg,#132335,#0b1421)}
+.checkmyid-overview,.checkmyid-workflow{min-width:0}
+.checkmyid-brand{display:flex;align-items:center;gap:clamp(14px,2vw,24px);margin-bottom:20px}
+.checkmyid-brand img{width:clamp(82px,11vw,124px);height:auto;aspect-ratio:1;flex:none;object-fit:contain}
+.checkmyid-brand .software-card-label{display:block;letter-spacing:1px;line-height:1.5}
+.checkmyid-brand h3{margin-top:5px;font-size:clamp(24px,3.5vw,38px);line-height:1.12}
+.checkmyid-intro,.checkmyid-modes{color:#c2d0de;font-size:15px;line-height:1.65;margin:0 0 16px}
+.checkmyid-download{display:flex;flex-wrap:wrap;align-items:center;gap:10px 15px;margin-top:22px}
+.checkmyid-download .btn:disabled{cursor:not-allowed;opacity:.8;filter:none;background:#c6a15f;color:#101923;border-color:#c6a15f}
+.checkmyid-download small{color:#b4c3d4;font-size:12px}
+.checkmyid-workflow{border-left:1px solid #344b63;padding-left:clamp(22px,3vw,40px)}
+.checkmyid-workflow h4{font-size:19px;line-height:1.35;margin:0 0 15px;color:#f2f6fb}
+.checkmyid-workflow ol{list-style:none;counter-reset:checkmyid-step;padding:0;margin:0 0 20px;display:grid;gap:14px}
+.checkmyid-workflow li{counter-increment:checkmyid-step;display:grid;grid-template-columns:27px minmax(0,1fr);gap:11px;align-items:start;color:#d5e1ee;font-size:14px;line-height:1.6;overflow-wrap:anywhere}
+.checkmyid-workflow li::before{content:counter(checkmyid-step);display:grid;place-items:center;width:27px;height:27px;border-radius:9px;border:1px solid #6b5d9c;background:#292345;color:#ded0ff;font-weight:800;font-size:12px}
+.checkmyid-scope{font-size:12px;color:#b4c3d4;line-height:1.55;margin:0;border-top:1px solid #344b63;padding-top:14px}
+@media(max-width:850px){.software-card.checkmyid-card{grid-template-columns:minmax(0,1fr)}.checkmyid-workflow{border-left:0;border-top:1px solid #344b63;padding:22px 0 0}}
+@media(max-width:380px){.checkmyid-brand{gap:10px}.checkmyid-brand img{width:76px}.checkmyid-brand h3{font-size:24px}.checkmyid-download{align-items:flex-start;flex-direction:column}}
