@@ -21,3 +21,9 @@ Static multilingual website for I-WORKS, with no build step. The site presents s
 
 ## Preview
 `python -m http.server 8084 --bind 127.0.0.1`
+
+## v6 — User experience redesign
+- Four fully localized catalogues, separate software and technology pages, and individual product pages with the existing explanatory content and demonstrations. No build step required.
+- Original brand assets: Stellar ECC Android launcher from Stellar-ECC-FINAL; Check My ID logo and SARISA emblem match their upstream app assets byte-for-byte; HAVOC GUARD mark from its `assets/branding/havoc_guard_mark.svg` (not its default Flutter launcher); e-PODNESOCI logo from ZDNP-PLATFORM's app assets. Fire Eye and IKARIUS retain the existing project emblems.
+- Test APK link for Check My ID remains disabled pending a verified release. Existing canonical URLs and hreflang are preserved, with new URLs in the sitemap.
+- Static validation: 56 HTML files, unique IDs, exactly one H1 per page, local images/links present, JavaScript syntax check. Browser rendering is still pending.
